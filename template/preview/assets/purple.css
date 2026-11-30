@@ -222,6 +222,14 @@ a:hover { color: var(--accent); }
   clip-path: polygon(50% 74%, 100% 37%, 100% 64%, 50% 100%);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .tile-grid { animation: settle 9s ease-in-out infinite alternate; }
+  @keyframes settle {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-.5rem); }
+  }
+}
+
 .tile-light { --tile-top: #e7d8fc; --tile-left: #a98bcf; --tile-right: #8d68bb; }
 .tile-medium { --tile-top: #bca3e6; --tile-left: #886bb3; --tile-right: #62428f; }
 .tile-deep { --tile-top: #9977d3; --tile-left: #7153a0; --tile-right: #513978; }
@@ -233,6 +241,12 @@ a:hover { color: var(--accent); }
 .tile:nth-child(5) { left: 51.5%; top: 54%; }
 .tile:nth-child(6) { left: 14.5%; top: 54%; }
 .tile:nth-child(7) { left: 33%; top: 70%; }
+
+.section-note {
+  margin: -0.75rem 0 clamp(1.5rem, 3vw, 2rem);
+  color: var(--muted);
+  font-size: .9375rem;
+}
 
 .project-nav {
   display: grid;
