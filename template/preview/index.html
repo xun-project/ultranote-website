@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>UltraNote design previews</title>
+<link rel="icon" href="../assets/img/common/favicon/favicon-32x32.png" sizes="32x32">
+<style>
+  :root {
+    --plum-950:#0E0718; --plum-900:#140A22; --plum-800:#1D0F33; --plum-700:#2A1647;
+    --purple:#9333EA; --purple-deep:#7E22CE; --magenta:#C026D3; --lilac:#D8B4FE;
+    --paper:#F7F4FB; --ink:#150A24; --gold:#F0B429;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; color:var(--paper);
+    font-family:ui-sans-serif,system-ui,"Segoe UI",Inter,Roboto,sans-serif;
+    background:
+      radial-gradient(70rem 40rem at 15% -10%, #3B1069 0%, transparent 60%),
+      radial-gradient(50rem 30rem at 100% 0%, #5B1E7A 0%, transparent 55%),
+      var(--plum-950);
+  }
+  .wrap { max-width:66rem; margin:0 auto; padding:3.5rem 1.25rem 4rem; }
+  .kicker { font-size:.78rem; letter-spacing:.22em; text-transform:uppercase; color:var(--lilac); margin:0 0 1rem; }
+  h1 { font-size:clamp(2rem,4.6vw,3.2rem); line-height:1.05; margin:0 0 1rem; letter-spacing:-.02em; }
+  h1 em { font-style:normal; background:linear-gradient(92deg,var(--lilac),var(--magenta)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  p.lead { max-width:44rem; color:#D9CFE8; font-size:1.02rem; line-height:1.65; margin:0 0 2.5rem; }
+  .grid { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(16rem,1fr)); }
+  a.card {
+    display:block; text-decoration:none; color:inherit; padding:1.4rem 1.35rem 1.5rem;
+    border:1px solid #3A2358; border-radius:16px; background:linear-gradient(180deg,#20102F,#170B26);
+    transition:transform .2s ease, border-color .2s ease;
+  }
+  a.card:hover,a.card:focus-visible { transform:translateY(-3px); border-color:var(--magenta); outline:none; }
+  a.card:focus-visible { box-shadow:0 0 0 3px #C026D355; }
+  .num { font-family:ui-monospace,Consolas,monospace; font-size:.75rem; color:var(--magenta); letter-spacing:.14em; }
+  .card h2 { font-size:1.15rem; margin:.5rem 0 .45rem; }
+  .card p { margin:0; font-size:.9rem; color:#BFB2D2; line-height:1.5; }
+  footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid #2C1B44; font-size:.82rem; color:#9D8FB4; display:flex; gap:1.2rem; flex-wrap:wrap; }
+  footer a { color:var(--lilac); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="kicker">Internal design review · not indexed</p>
+  <h1>Three directions, <em>one palette</em>.</h1>
+  <p class="lead">Same content, same UltraNote colours taken from the browser icon — different structures. Look at each on a phone as well as a desktop; the point of the exercise is to find the one that reads as a product, not as a template.</p>
+
+  <div class="grid">
+    <a class="card" href="map.html">
+      <span class="num">01</span>
+      <h2>Ecosystem map</h2>
+      <p>UES at the centre, seven projects orbiting it. Communicates "a network of things" instead of listing them.</p>
+    </a>
+    <a class="card" href="editorial.html">
+      <span class="num">02</span>
+      <h2>Editorial</h2>
+      <p>Paper-white, oversized type, numbered rows and rule lines. Reads like a publication about the work.</p>
+    </a>
+    <a class="card" href="technical.html">
+      <span class="num">03</span>
+      <h2>Technical</h2>
+      <p>Near-black plum, monospace labels, status tokens. Closest to the browser's own chrome.</p>
+    </a>
+  </div>
+
+  <footer>
+    <span>© UltraNote Ecosystem</span>
+    <a href="legal/attribution.html">Attribution</a>
+    <a href="legal/source.html">Source availability</a>
+    <a href="../index.html">Current live page</a>
+  </footer>
+</main>
+</body>
+</html>
